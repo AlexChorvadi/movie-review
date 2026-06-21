@@ -1,16 +1,77 @@
-# React + Vite
+**Live:** [Web](https://movieflix-krushi.netlify.app)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# NeonFlix Movie Review App
 
-Currently, two official plugins are available:
+A modern movie search and review application built with React, Vite, and React Router. Users can search movies, filter by type, view details, and save favorites in a slide-out drawer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- Search movies by title
+- Filter results by type (`movie`, `series`, `episode`, or all)
+- Browse paginated search results
+- View detailed movie information and ratings
+- Save/remove favorite movies
+- Responsive UI for desktop and mobile
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- React Router DOM
+- Tailwind-style utility classes (via custom CSS classes used in the app)
+- OMDb API for movie data
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Prerequisites
+
+Before running the app, make sure you have:
+
+- Node.js installed
+- npm or another package manager
+- An OMDb API key
+
+## 🚀 Getting Started
+
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Create a `.env` file in the project root and add your OMDb API key:
+   ```env
+   VITE_OMDB_API_KEY=your_api_key_here
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 📁 Project Structure
+
+- `src/` — main application source code
+  - `components/` — reusable UI components
+  - `App.jsx` — route setup and provider wrapper
+  - `MovieContext.jsx` — global state management
+- `public/` — static files
+
+## 🎬 How It Works
+
+- The navbar lets users input search text and choose a media type.
+- Search results are fetched from the OMDb API.
+- Clicking a movie opens its details page.
+- Favorites are stored in context and accessible from the drawer.
+
+## 🧪 Available Scripts
+
+- `npm run dev` — starts the local development server
+- `npm run build` — builds the app for production
+- `npm run preview` — previews the production build
+- `npm run lint` — runs ESLint checks
+
+## ⚠️ Notes
+
+- The app depends on the OMDb API, so a valid API key is required for movie searches and details.
+- If you see empty results, double-check your API key and the search query.
+
+## 👤 Author
+
+Built as a movie review/search app for learning and portfolio use.
